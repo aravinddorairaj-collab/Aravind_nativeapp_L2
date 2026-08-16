@@ -1,0 +1,10 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Single-page weather intelligence dashboard featuring real-time meteorological metrics, 7-day forecasts, and actionable activity planning recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
